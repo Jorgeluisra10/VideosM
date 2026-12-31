@@ -32,3 +32,11 @@ assets/musica/*
 # pistas separadas que deja el render (voz sola y música + efectos)
 trabajo/salida/stems/
 trabajo/salida/guion-capcut*.txt
+
+# reels de otras personas usados como referencia: no se suben
+referencias/**/*.mp4
+referencias/**/*.mov
+referencias/**/*.webm
+referencias/**/*.mp3
+referencias/**/*.wav
+referencias/**/*.m4a

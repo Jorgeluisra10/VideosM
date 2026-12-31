@@ -1,0 +1,145 @@
+{
+ "titulo": "Derinkuyu: la ciudad bajo tierra",
+ "scenes": [
+  {
+   "t": "PIEZA",
+   "voz": "Un vecino derribó la pared de su sótano y encontró un túnel hacia una ciudad escondida.",
+   "dur": 8.0,
+   "h": "BAJO EL SÓTANO",
+   "w": "CIUDAD",
+   "cap": "el hallazgo",
+   "pieza": {
+    "id": "der-gancho"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Excavada en roca volcánica blanda, que se tallaba con picos y se endurecía al aire.",
+   "dur": 7.0,
+   "h": "ROCA BLANDA",
+   "w": "ROCA",
+   "cap": "tallar",
+   "pieza": {
+    "id": "der-roca"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Bajamos por los primeros pisos: establos con caballos y burros, y casas con camas, hornos y antorchas.",
+   "dur": 8.0,
+   "h": "PRIMEROS PISOS",
+   "w": "PISOS",
+   "cap": "descenso",
+   "pieza": {
+    "id": "der-niveles-a"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Más abajo, bodegas con tinajas, cocinas con humo, una prensa de aceite y hasta una escuela.",
+   "dur": 8.0,
+   "h": "PISOS DEL MEDIO",
+   "w": "MEDIO",
+   "cap": "descenso",
+   "pieza": {
+    "id": "der-niveles-b"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Al fondo, una iglesia con cruz y velas, refugios para dormir y un pozo hasta el agua.",
+   "dur": 8.0,
+   "h": "EL FONDO",
+   "w": "FONDO",
+   "cap": "descenso",
+   "pieza": {
+    "id": "der-niveles-c"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "¿Y el aire? Seguramente bajaba frío por los pozos, se calentaba dentro y subía por los laterales, renovándose sin ventiladores.",
+   "dur": 10.0,
+   "h": "EL AIRE",
+   "w": "AIRE",
+   "cap": "ventilación",
+   "pieza": {
+    "id": "der-aire"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Si llegaban invasores, rodaban una puerta de piedra de media tonelada que solo se cerraba desde dentro.",
+   "dur": 8.0,
+   "h": "PUERTA DE PIEDRA",
+   "w": "PIEDRA",
+   "cap": "defensa",
+   "pieza": {
+    "id": "der-puerta"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Así vivían hasta veinte mil personas, con caballos, cabras y gallinas, cocinando y durmiendo bajo tierra.",
+   "dur": 8.0,
+   "h": "VEINTE MIL",
+   "w": "PERSONAS",
+   "cap": "población",
+   "pieza": {
+    "id": "der-gente"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Se cree que largos túneles unían otras ciudades subterráneas, aunque hoy no se recorren.",
+   "dur": 7.0,
+   "h": "TÚNELES",
+   "w": "TÚNELES",
+   "cap": "conexión",
+   "pieza": {
+    "id": "der-tunel"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Arriba, los soldados buscaban por todas partes y no encontraban a nadie: abajo, todos guardaban silencio.",
+   "dur": 8.0,
+   "h": "NADIE",
+   "w": "NADIE",
+   "cap": "escondite",
+   "pieza": {
+    "id": "der-invasores"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "Hoy los turistas bajan con cascos y linternas, pero solo visitan una parte.",
+   "dur": 7.0,
+   "h": "HOY",
+   "w": "PARTE",
+   "cap": "turismo",
+   "pieza": {
+    "id": "der-hoy"
+   }
+  },
+  {
+   "t": "PIEZA",
+   "voz": "La próxima vez que reformes tu propiedad… ¿y si derribas otra pared? Quién sabe qué esconde.",
+   "dur": 8.0,
+   "h": "OTRA PARED",
+   "w": "PARED",
+   "cap": "remate",
+   "pieza": {
+    "id": "der-cierre"
+   }
+  },
+  {
+   "t": "CTA",
+   "voz": "Guárdalo y síguenos en IMNOBA: propiedades y vehículos.",
+   "dur": 5.0,
+   "h": "SÍGUENOS EN IMNOBA",
+   "w": "IMNOBA",
+   "ic": "casa"
+  }
+ ]
+}
