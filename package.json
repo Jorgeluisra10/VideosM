@@ -43,7 +43,8 @@
     "ia:importar": "node scripts/ia/importar-plan.mjs",
     "ia:mock": "node scripts/ia/mock-server.mjs",
     "proyecto": "node scripts/proyecto.mjs",
-    "capcut": "node scripts/anim/capcut.mjs"
+    "capcut": "node scripts/anim/capcut.mjs",
+    "borrador": "node scripts/borrador.mjs"
   },
   "keywords": [
     "remotion",

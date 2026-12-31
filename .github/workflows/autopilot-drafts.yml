@@ -1,0 +1,46 @@
+# Cola de borradores. AUTO-PUBLICACIÓN DESACTIVADA: este workflow no tiene ningún paso que publique,
+# no usa secretos y solo puede LEER el repositorio. Prepara la carpeta del día y la deja para revisión.
+name: Borradores para revisión
+
+on:
+  schedule:
+    - cron: "17 11 * * *" # 06:17 en Colombia (UTC-5)
+  workflow_dispatch:
+    inputs:
+      fecha:
+        description: "Fecha del borrador (AAAA-MM-DD). Vacío = hoy en Colombia."
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: borradores
+  cancel-in-progress: false
+
+jobs:
+  borrador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Preparar y revisar el borrador del día
+        id: borrador
+        env:
+          FECHA: ${{ inputs.fecha }} # por variable de entorno, nunca pegado dentro del comando
+        run: node scripts/borrador.mjs "$FECHA"
+
+      - name: Dejar el borrador descargable para revisión
+        uses: actions/upload-artifact@v4
+        with:
+          name: borrador-${{ steps.borrador.outputs.fecha }}
+          path: drafts/${{ steps.borrador.outputs.fecha }}/
+          retention-days: 14
