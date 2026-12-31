@@ -24,6 +24,7 @@ Si hay dos videos el mismo día: `AAAA-MM-DD-2`.
 - Cada video guardado agranda el repositorio para siempre; borrar la carpeta no recupera ese espacio.
 
 ## ⏰ Automatización
-`.github/workflows/autopilot-drafts.yml` corre cada día (≈ 6:17 a. m. Colombia) y a mano. Solo prepara la carpeta del día,
-revisa qué falta y la deja como *artifact* descargable. **No escribe guiones, no renderiza, no hace commits y no publica.**
+`.github/workflows/autopilot-drafts.yml` corre cada día (≈ 6:17 a. m. Colombia) y a mano. Prepara la carpeta del día,
+revisa qué falta y la deja como *artifact* descargable. Además recolecta tendencias de YouTube y sube **solo** el reporte
+`referencias/tendencias-AAAA-MM-DD.md`. **No escribe guiones, no renderiza y no publica.**
 Solo funciona cuando el archivo ya está en la rama principal (`main`).

@@ -44,3 +44,13 @@
 - **Ritmo de cortes** (cada cuántos segundos cambia el plano, la capa paralaje o el subtítulo).
 - **Estructura narrativa** (gancho → desarrollo en 3 puntos → remate/CTA).
 - **NUNCA copiar el guion literal ni las imágenes;** adaptar la fórmula a inmobiliaria o automotriz en Colombia.
+
+## Canales de YouTube para el recolector (`npm run tendencias`)
+*Un canal por línea: `- Nombre — URL`. Añade o quita líneas para cambiar lo que se revisa. Por ahora las tendencias salen solo de YouTube (sin Instagram ni TikTok).*
+- Kurzgesagt — https://www.youtube.com/@kurzgesagt
+- Vox — https://www.youtube.com/@Vox
+- Veritasium — https://www.youtube.com/@veritasium
+- The B1M — https://www.youtube.com/@TheB1M
+- Zack D. Films — https://www.youtube.com/@zackdfilms
+- DamiLee — https://www.youtube.com/@DamiLeeArch
+- Johnny Harris — https://www.youtube.com/@johnnyharris

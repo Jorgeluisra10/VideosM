@@ -1,5 +1,6 @@
-# Cola de borradores. AUTO-PUBLICACIÓN DESACTIVADA: este workflow no tiene ningún paso que publique,
-# no usa secretos y solo puede LEER el repositorio. Prepara la carpeta del día y la deja para revisión.
+# Cola de borradores y tendencias. AUTO-PUBLICACIÓN DESACTIVADA: ningún paso publica en redes.
+# No usa secretos propios. Prepara la carpeta del día para revisión y sube al repositorio SOLO el
+# reporte referencias/tendencias-AAAA-MM-DD.md (YouTube, con yt-dlp).
 name: Borradores para revisión
 
 on:
@@ -13,7 +14,7 @@ on:
         type: string
 
 permissions:
-  contents: read
+  contents: write # solo para el commit del reporte de tendencias
 
 concurrency:
   group: borradores
@@ -22,7 +23,7 @@ concurrency:
 jobs:
   borrador:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -44,3 +45,30 @@ jobs:
           name: borrador-${{ steps.borrador.outputs.fecha }}
           path: drafts/${{ steps.borrador.outputs.fecha }}/
           retention-days: 14
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar yt-dlp
+        run: pip install -U "yt-dlp[default]" # sin fijar versión: YouTube cambia y hace falta la última
+
+      - name: Recolectar tendencias de YouTube
+        run: node scripts/recolectar-tendencias.mjs
+
+      # El token solo se usa en este paso: yt-dlp no lo ve (checkout con persist-credentials: false).
+      - name: Guardar el reporte en el repositorio
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git add referencias/tendencias-*.md
+          if git diff --cached --quiet; then
+            echo "El reporte no cambió."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Tendencias de YouTube del $(TZ=America/Bogota date +%F)"
+          remoto="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git pull --rebase "$remoto" "$GITHUB_REF_NAME"
+          git push "$remoto" "HEAD:$GITHUB_REF_NAME"

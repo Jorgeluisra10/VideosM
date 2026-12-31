@@ -44,7 +44,8 @@
     "ia:mock": "node scripts/ia/mock-server.mjs",
     "proyecto": "node scripts/proyecto.mjs",
     "capcut": "node scripts/anim/capcut.mjs",
-    "borrador": "node scripts/borrador.mjs"
+    "borrador": "node scripts/borrador.mjs",
+    "tendencias": "node scripts/recolectar-tendencias.mjs"
   },
   "keywords": [
     "remotion",
