@@ -135,3 +135,9 @@ En `drafts/AAAA-MM-DD/` con `guion.md`, `caption.txt` y `video-final.mp4` (`npm 
 - `medir-voces.mjs`: **a fecha de hoy no está en el repositorio** (en ninguna rama). Si existe en tu computador, súbelo a `scripts/` y úsalo. Mientras tanto, la voz se mide y alinea con `npm run capcut`, y cada escena cumple `palabras / 2,4 + 0,5 ≤ duración en segundos`.
 - Después de `npm run anim:prueba` (que no genera video), verifica **3 fotogramas** del MP4 renderizado con ffmpeg y míralos:
   `ffmpeg -v error -ss <segundo> -i <video.mp4> -frames:v 1 <salida.png>` (inicio, mitad y final).
+
+### 🧭 Antes de proponer temas o escribir cualquier guion
+- Lee **`nicho.md`** (mezcla de temas, tono, narrativa, paleta y llamado a la acción) y **`referencias/fuentes.md`** (cuentas de referencia y qué extraer de cada tendencia). Aplica también a `/ideas` y `/video`.
+- De las referencias se toma la **fórmula** (gancho, ritmo, estructura), nunca el guion ni las imágenes. No des por vistas cuentas o videos que no pudiste abrir.
+- Si chocan con `REGLAS_DE_VIDEO.md`, gana `REGLAS_DE_VIDEO.md`: se dice «propiedad o vehículo» (nunca «casa o carro»), sin promesas de ganancias ni asesoría legal o fiscal.
+- `nicho.md` es de **IMNOBA**: en videos de SINAPSIS no se usa su nicho, paleta ni llamado a la acción (las marcas no se mezclan).
